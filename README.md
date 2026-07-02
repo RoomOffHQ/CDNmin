@@ -1,0 +1,2 @@
+# CDNmin
+RoomOff CDN
